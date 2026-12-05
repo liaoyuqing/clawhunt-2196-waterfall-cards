@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# 微信小程序「构建 npm」的产物：由 miniprogram/package.json 依赖生成，不入库。
+# 集成方 clone 后在微信开发者工具里执行「工具 → 构建 npm」即可重建。
+miniprogram/miniprogram_npm/

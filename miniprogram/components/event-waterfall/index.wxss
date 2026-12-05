@@ -1,0 +1,53 @@
+.waterfall {
+  display: flex;
+  align-items: flex-start;
+  /* 列间距 16rpx */
+  gap: 16rpx;
+  padding: 0 24rpx;
+}
+
+.waterfall__column {
+  flex: 1;
+  min-width: 0;
+}
+
+.waterfall__item {
+  margin-bottom: 16rpx;
+}
+
+.waterfall__skeleton {
+  margin-bottom: 16rpx;
+  padding: 16rpx;
+  background: #FFFFFF;
+  border-radius: 16rpx;
+}
+
+.waterfall__skeleton-block {
+  width: 100%;
+  height: 240rpx;
+  border-radius: 12rpx;
+  background: #F0F0F0;
+}
+
+.waterfall__skeleton-line {
+  margin-top: 16rpx;
+  width: 80%;
+  height: 28rpx;
+  border-radius: 8rpx;
+  background: #F0F0F0;
+}
+
+.waterfall__skeleton-line--short {
+  width: 50%;
+}
+
+.waterfall__finished {
+  display: flex;
+  justify-content: center;
+  padding: 24rpx 0 40rpx;
+}
+
+.waterfall__finished-text {
+  font-size: 24rpx;
+  color: #A8A8A8;
+}

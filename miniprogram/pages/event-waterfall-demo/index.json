@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "event-waterfall": "../../components/event-waterfall/index"
+  }
+}

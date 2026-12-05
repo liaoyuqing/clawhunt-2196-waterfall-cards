@@ -1,0 +1,4 @@
+page {
+  background: #F5F6F7;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Helvetica, sans-serif;
+}

@@ -1,0 +1,37 @@
+.page {
+  min-height: 100vh;
+  background: #F5F6F7;
+  padding-bottom: 48rpx;
+}
+
+.page__header {
+  padding: 32rpx 24rpx 24rpx;
+}
+
+.page__title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #1A1A1A;
+  line-height: 56rpx;
+}
+
+.page__summary {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: #8B8B8B;
+  line-height: 36rpx;
+}
+
+.page__tap {
+  margin: 24rpx;
+  padding: 20rpx;
+  background: #FFFFFF;
+  border-radius: 12rpx;
+}
+
+.page__tap-text {
+  font-size: 26rpx;
+  color: #1A1A1A;
+}

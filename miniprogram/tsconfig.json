@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2018",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "strict": true,
+    "noImplicitAny": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "types": [
+      "miniprogram-api-typings"
+    ],
+    "outDir": "dist-tsc"
+  },
+  "include": [
+    "./**/*.ts"
+  ],
+  "exclude": [
+    "miniprogram_npm/**/*",
+    "node_modules/**/*"
+  ]
+}

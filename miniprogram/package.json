@@ -1,0 +1,9 @@
+{
+  "name": "member-space-miniapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "会员空间平台小程序示例工程（工单 2196）：构建 npm 用",
+  "dependencies": {
+    "tdesign-miniprogram": "1.18.0"
+  }
+}

@@ -1,0 +1,134 @@
+.event-card {
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+}
+
+.event-card__cover-wrap {
+  position: relative;
+  width: 100%;
+  background: #F3F3F3;
+  overflow: hidden;
+}
+
+.event-card__cover {
+  display: block;
+  width: 100%;
+}
+
+.event-card__placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #F0F0F0;
+}
+
+.event-card__placeholder-img {
+  width: 96rpx;
+  height: 96rpx;
+}
+
+.event-card__placeholder-text {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #9A9A9A;
+}
+
+.event-card__badge {
+  position: absolute;
+  top: 12rpx;
+  left: 12rpx;
+  display: flex;
+  align-items: center;
+  padding: 4rpx 12rpx;
+  border-radius: 8rpx;
+}
+
+.event-card__badge--closed {
+  background: rgba(0, 0, 0, 0.56);
+}
+
+.event-card__badge--member {
+  background: rgba(214, 122, 0, 0.85);
+}
+
+.event-card__badge-text {
+  margin-left: 4rpx;
+  font-size: 20rpx;
+  color: #FFFFFF;
+  line-height: 28rpx;
+}
+
+.event-card__lock {
+  position: absolute;
+  top: 12rpx;
+  right: 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 20rpx;
+  background: rgba(0, 0, 0, 0.56);
+}
+
+.event-card__body {
+  padding: 16rpx;
+}
+
+.event-card__type-row {
+  display: flex;
+  align-items: center;
+  min-height: 36rpx;
+}
+
+.event-card__badge-label {
+  margin-left: 8rpx;
+  font-size: 22rpx;
+  color: #D67600;
+  line-height: 32rpx;
+}
+
+.event-card__remaining {
+  margin-left: auto;
+  font-size: 22rpx;
+  color: #D64A2B;
+  line-height: 32rpx;
+}
+
+.event-card__title {
+  margin-top: 8rpx;
+  font-size: 28rpx;
+  color: #1A1A1A;
+  line-height: 40rpx;
+  /* 最多两行标题，超出省略 */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.event-card__meta {
+  margin-top: 12rpx;
+}
+
+.event-card__meta-row {
+  display: flex;
+  align-items: center;
+  margin-top: 6rpx;
+}
+
+.event-card__meta-text {
+  margin-left: 6rpx;
+  font-size: 24rpx;
+  color: #8B8B8B;
+  line-height: 34rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

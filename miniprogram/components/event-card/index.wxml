@@ -1,0 +1,52 @@
+<view class="event-card" bindtap="onTap">
+  <view class="event-card__cover-wrap" style="height: {{coverHeight}}rpx;">
+    <t-image
+      class="event-card__cover"
+      src="{{coverUrl}}"
+      mode="aspectFill"
+      lazy="{{true}}"
+      width="100%"
+      height="{{coverHeight}}rpx"
+      binderror="onCoverError"
+    >
+      <!-- 封面加载失败时展示占位图 -->
+      <view slot="error" class="event-card__placeholder">
+        <image class="event-card__placeholder-img" src="{{placeholder}}" mode="aspectFit" />
+        <text class="event-card__placeholder-text">封面加载失败</text>
+      </view>
+    </t-image>
+
+    <view wx:if="{{showClosedDoor}}" class="event-card__badge event-card__badge--closed">
+      <t-icon name="lock-on" size="20rpx" color="#FFFFFF" />
+      <text class="event-card__badge-text">闭门会</text>
+    </view>
+    <view wx:if="{{showMemberOnly}}" class="event-card__badge event-card__badge--member">
+      <t-icon name="star-filled" size="20rpx" color="#FFFFFF" />
+      <text class="event-card__badge-text">会员专享</text>
+    </view>
+    <view wx:if="{{showLock}}" class="event-card__lock">
+      <t-icon name="lock-on" size="32rpx" color="#FFFFFF" />
+    </view>
+  </view>
+
+  <view class="event-card__body">
+    <view class="event-card__type-row">
+      <t-tag theme="primary" variant="light-outline" size="small" shape="round">{{typeText}}</t-tag>
+      <text wx:if="{{badgeText}}" class="event-card__badge-label">{{badgeText}}</text>
+      <text wx:if="{{remainingText}}" class="event-card__remaining">{{remainingText}}</text>
+    </view>
+
+    <view class="event-card__title">{{title}}</view>
+
+    <view class="event-card__meta">
+      <view class="event-card__meta-row">
+        <t-icon name="time" size="24rpx" color="#8B8B8B" />
+        <text class="event-card__meta-text">{{startAtText}}</text>
+      </view>
+      <view class="event-card__meta-row">
+        <t-icon name="location" size="24rpx" color="#8B8B8B" />
+        <text class="event-card__meta-text">{{venueName}}</text>
+      </view>
+    </view>
+  </view>
+</view>

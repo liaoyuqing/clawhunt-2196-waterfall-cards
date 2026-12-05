@@ -1,0 +1,23 @@
+{
+  "name": "clawhunt-2196-waterfall-cards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "会员空间平台小程序 · 双列瀑布流活动卡片组件与左右列高度平衡（工单 2196）",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build:mp": "tsc -p tsconfig.build.json",
+    "build:npm": "node scripts/build-npm.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "report": "node scripts/render-layout-report.mjs",
+    "verify": "npm run build:mp && npm run typecheck && npm run test && npm run report"
+  },
+  "devDependencies": {
+    "miniprogram-api-typings": "5.3.1",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  },
+  "dependencies": {
+    "tdesign-miniprogram": "1.18.0"
+  }
+}

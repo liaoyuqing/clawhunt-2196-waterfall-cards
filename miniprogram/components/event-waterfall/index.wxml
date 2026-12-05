@@ -1,0 +1,35 @@
+<view class="waterfall">
+  <view class="waterfall__column waterfall__column--left">
+    <view
+      wx:for="{{leftCards}}"
+      wx:key="index"
+      class="waterfall__item"
+    >
+      <event-card layout="{{item}}" bind:tap="onCardTap" />
+    </view>
+    <view wx:if="{{loading}}" class="waterfall__skeleton">
+      <view class="waterfall__skeleton-block"></view>
+      <view class="waterfall__skeleton-line"></view>
+      <view class="waterfall__skeleton-line waterfall__skeleton-line--short"></view>
+    </view>
+  </view>
+
+  <view class="waterfall__column waterfall__column--right">
+    <view
+      wx:for="{{rightCards}}"
+      wx:key="index"
+      class="waterfall__item"
+    >
+      <event-card layout="{{item}}" bind:tap="onCardTap" />
+    </view>
+    <view wx:if="{{loading}}" class="waterfall__skeleton">
+      <view class="waterfall__skeleton-block"></view>
+      <view class="waterfall__skeleton-line"></view>
+      <view class="waterfall__skeleton-line waterfall__skeleton-line--short"></view>
+    </view>
+  </view>
+
+  <view wx:if="{{finished && !loading}}" class="waterfall__finished">
+    <text class="waterfall__finished-text">没有更多了</text>
+  </view>
+</view>
