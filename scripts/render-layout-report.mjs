@@ -212,28 +212,28 @@ const states = [
     item: '闭门会角标',
     expected: 'access_level/event_type 含「闭门」时显示',
     actual: 'isClosedDoor 判定用例通过',
-    file: 'evidence/screenshots/iphone-se-events-states.png',
+    file: 'docs/screenshots/iphone-se-events-states.png',
   },
   {
     ac: 'AC3',
     item: '仅剩 N 席提示',
     expected: 'remaining ≤ 5 时显示「仅剩 N 席」',
     actual: 'formatRemaining(3) = ' + layout.formatRemaining(3),
-    file: 'evidence/screenshots/iphone-se-events-states.png',
+    file: 'docs/screenshots/iphone-se-events-states.png',
   },
   {
     ac: 'AC3',
     item: '锁形图标',
     expected: 'locked=true 时显示',
     actual: 'showLock 判定用例通过',
-    file: 'evidence/screenshots/iphone-se-events-states.png',
+    file: 'docs/screenshots/iphone-se-events-states.png',
   },
   {
     ac: 'AC4',
     item: '封面加载失败显示占位图',
     expected: '封面 404/损坏时展示 placeholder.png',
     actual: 'mock 第 4 条使用损坏封面，模拟器截图已取证',
-    file: 'evidence/screenshots/iphone-se-cover-fallback.png',
+    file: 'docs/screenshots/iphone-se-cover-fallback.png',
   },
 ];
 

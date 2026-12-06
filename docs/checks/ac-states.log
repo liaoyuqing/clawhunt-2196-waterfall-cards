@@ -6,7 +6,7 @@ AC=AC1 | 状态项=10 条已知宽高数据的两列高度差 | 期望值=高度
 AC=AC1 | 状态项=isBalanced(10 条数据) | 期望值=true | 实测值=true | 证据文件=tests/waterfall-layout.test.ts
 AC=AC2 | 状态项=追加第二页后第一页 10 张卡片的列归属与高度 | 期望值=全部与仅分配第一页时一致 | 实测值=全部一致 | 证据文件=docs/checks/layout-report.md
 AC=AC2 | 状态项=isAppendStable(20 条数据, pageSize=10) | 期望值=true | 实测值=true | 证据文件=tests/waterfall-layout.test.ts
-AC=AC3 | 状态项=闭门会角标 | 期望值=access_level/event_type 含「闭门」时显示 | 实测值=isClosedDoor 判定用例通过 | 证据文件=evidence/screenshots/iphone-se-events-states.png
-AC=AC3 | 状态项=仅剩 N 席提示 | 期望值=remaining ≤ 5 时显示「仅剩 N 席」 | 实测值=formatRemaining(3) = 仅剩 3 席 | 证据文件=evidence/screenshots/iphone-se-events-states.png
-AC=AC3 | 状态项=锁形图标 | 期望值=locked=true 时显示 | 实测值=showLock 判定用例通过 | 证据文件=evidence/screenshots/iphone-se-events-states.png
-AC=AC4 | 状态项=封面加载失败显示占位图 | 期望值=封面 404/损坏时展示 placeholder.png | 实测值=mock 第 4 条使用损坏封面，模拟器截图已取证 | 证据文件=evidence/screenshots/iphone-se-cover-fallback.png
+AC=AC3 | 状态项=闭门会角标 | 期望值=access_level/event_type 含「闭门」时显示 | 实测值=isClosedDoor 判定用例通过 | 证据文件=docs/screenshots/iphone-se-events-states.png
+AC=AC3 | 状态项=仅剩 N 席提示 | 期望值=remaining ≤ 5 时显示「仅剩 N 席」 | 实测值=formatRemaining(3) = 仅剩 3 席 | 证据文件=docs/screenshots/iphone-se-events-states.png
+AC=AC3 | 状态项=锁形图标 | 期望值=locked=true 时显示 | 实测值=showLock 判定用例通过 | 证据文件=docs/screenshots/iphone-se-events-states.png
+AC=AC4 | 状态项=封面加载失败显示占位图 | 期望值=封面 404/损坏时展示 placeholder.png | 实测值=mock 第 4 条使用损坏封面，模拟器截图已取证 | 证据文件=docs/screenshots/iphone-se-cover-fallback.png

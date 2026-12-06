@@ -1,7 +1,12 @@
 node_modules/
+# 本机 npm 镜像配置，含本机环境信息，不入库。
+.npmrc
 dist/
 coverage/
 *.log
+
+# 交付证据：AC 状态日志是验收材料，必须入库（否定规则要放在 *.log 之后）。
+!docs/checks/*.log
 .DS_Store
 
 # 微信小程序「构建 npm」的产物：由 miniprogram/package.json 依赖生成，不入库。

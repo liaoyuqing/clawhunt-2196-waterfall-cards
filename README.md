@@ -116,7 +116,9 @@ npm run verify      # 以上四步串起来
 期望值：`isClosedDoor` 对「闭门会」为 true、对「公开课」为 false；`formatRemaining(3) === '仅剩 3 席'`、
 `formatRemaining(30) === ''`；`locked` 为 true 时卡片右上角渲染 t-icon。
 实测值：三条断言全部通过；模拟器截图里可见闭门会角标、「仅剩 N 席」红色提示与右上角锁形图标。
-证据：`tests/waterfall-layout.test.ts` 的「展示文案」分组、`docs/checks/ac-states.log`。
+证据：`tests/waterfall-layout.test.ts` 的「展示文案」分组、`docs/checks/ac-states.log`、
+截图 `docs/screenshots/iphone-se-events-states.png`（iPhone 6/7/8 = 375×667）与
+`docs/screenshots/iphone-15-pro-max-list.png`（iPhone 15 Pro Max = 430×932）。
 
 失败长相：若阈值写成 `remaining < 5`，则 `formatRemaining(5)` 会返回空串，
 「仅剩 N 席」用例报 `expected '仅剩 5 席' to be ''`。
@@ -126,9 +128,16 @@ npm run verify      # 以上四步串起来
 判据命令：模拟器打开示例页，第 4 条 mock 的封面地址指向故意损坏的 PNG
 期望值：t-image 触发 error 事件，`slot="error"` 渲染 `/assets/covers/placeholder.png`，卡片高度不变。
 实测值：截图中该卡片显示灰底占位图与「封面加载失败」提示，其余 11 条正常显示封面。
-证据：交付正文引用的占位图截图、`miniprogram/assets/covers/placeholder.png`、`miniprogram/assets/covers/broken-cover.png`。
+证据：`docs/screenshots/iphone-se-cover-fallback.png`（iPhone 6/7/8）、
+`docs/screenshots/iphone-15-pro-max-list.png`、`miniprogram/assets/covers/placeholder.png`、
+`miniprogram/assets/covers/broken-cover.png`。
 
-失败长相：若删掉 `slot="error"`，封面区域会留白（背景色 #F0F0F0），截图中看不到占位图与提示文案。
+实现要点：`t-image` 必须**同时**满足两个条件才会渲染自定义 error 插槽 ——
+① 组件上挂 `error="slot"`；② 子节点写 `<view slot="error">`。只写 slot 而不传 `error="slot"`，
+`t-image` 会走默认分支，只渲染一个灰色的 `t-icon name="close"` 叉号，占位图与「封面加载失败」文案都不出现。
+
+失败长相：若漏掉 `error="slot"`，截图里封面区只剩灰底 + 一个叉号，看不到占位图与提示文案；
+若删掉 `slot="error"` 整段，则同一位置同样只剩叉号。
 
 ## 6. 对接点
 
